@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+*.local
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+node_modules/
+dist/
+uploads/
+backups/
+*.sql.gz
+*.log
